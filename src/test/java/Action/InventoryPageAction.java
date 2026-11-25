@@ -1,10 +1,7 @@
 package Action;
 
 import UI.InventoryPageUI;
-import org.openqa.selenium.By;
-import org.openqa.selenium.JavascriptExecutor;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
+import org.openqa.selenium.*;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.WebDriverWait;
@@ -195,8 +192,10 @@ public class InventoryPageAction {
 
     // Lấy tiêu đề trang giỏ hàng ("Your Cart")
     public String getCartPageTitle() {
-        return wait.until(ExpectedConditions.visibilityOfElementLocated(InventoryPageUI.CART_PAGE_TITLE)).getText();
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        return wait.ignoring(StaleElementReferenceException.class)
+                .until(ExpectedConditions.visibilityOfElementLocated(InventoryPageUI.CART_PAGE_TITLE))
+                .getText();
     }
-
 
 }

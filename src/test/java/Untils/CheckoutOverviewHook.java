@@ -7,6 +7,7 @@ import Action.YourCartPageAction;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
+import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 
 import java.time.Duration;
@@ -44,6 +45,16 @@ public class CheckoutOverviewHook {
         yourCartPage.clickCheckoutButton();
 
         checkoutInformationPage = new CheckoutInformationPageAction(driver);
+        checkoutInformationPage.enterFirstName("test");
+        checkoutInformationPage.enterLastName("info");
+        checkoutInformationPage.enterPostalCode("1000");
         checkoutInformationPage.clickContinue();
+    }
+
+    @AfterMethod
+    public void tearDown(){
+        if (driver !=null){
+            driver.quit();
+        }
     }
 }

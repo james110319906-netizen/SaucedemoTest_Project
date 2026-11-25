@@ -22,7 +22,7 @@ public class CheckoutOverviewPageTest extends CheckoutOverviewHook {
 
         Assert.assertEquals(overviewPage.getPageTitle(), "Checkout: Overview", "Sai tiêu đề trang!");
 
-        List<String> expectedProducts = Arrays.asList("Sauce Labs Backpack", "Sauce Labs Bike Light");
+        List<String> expectedProducts = Arrays.asList("Sauce Labs Bike Light","Sauce Labs Backpack","Sauce Labs Bolt T-Shirt");
         List<String> actualProducts = overviewPage.getProductNames();
         Assert.assertEquals(actualProducts, expectedProducts, "Danh sách sản phẩm không khớp!");
     }

@@ -3,7 +3,7 @@ package UI;
 import org.openqa.selenium.By;
 
 public class ChecKoutOverviewPageUI {
-    public static final By PAGE_TITLE = By.xpath("//span[contains(text(),'Com')]");
+    public static final By PAGE_TITLE = By.xpath("//span[contains(text(),'Checkout')]");
 
     public static final By CART_ITEMS = By.className("cart_item");
     public static final By ITEM_NAME = By.className("inventory_item_name");
