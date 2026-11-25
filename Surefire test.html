@@ -1,0 +1,265 @@
+<html>
+<head>
+<title>TestNG:  Surefire test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Surefire test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>37/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Wed Nov 25 21:19:08 GMT+07:00 2026</td>
+</tr>
+<tr><td>Total time:</td><td>131 seconds (131971 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='Feature.InventoryPageTest.testSortNameAToZ()'><b>testSortNameAToZ</b><br>Test class: Feature.InventoryPageTest<br>Test method: Kiểm tra sắp xếp sản phẩm theo tên từ A đến Z</td>
+<td></td>
+<td>0</td>
+<td>Feature.InventoryPageTest@1a0dcaa</td></tr>
+<tr>
+<td title='Feature.SauceDemoLogin.SauceLoginTest()'><b>SauceLoginTest</b><br>Test class: Feature.SauceDemoLogin<br>Parameters: {TestCaseID=TC03, ExpectedResult=fail, ExpectedMessage=Epic sadface: Username and password do not match any user in this service, Username=standard_user1, Password=secret_sauce}</td>
+<td></td>
+<td>0</td>
+<td>Feature.SauceDemoLogin@8909f18</td></tr>
+<tr>
+<td title='Feature.YourCartPageTest.verifyCartPageTitleAndLabels()'><b>verifyCartPageTitleAndLabels</b><br>Test class: Feature.YourCartPageTest<br>Test method: Kiểm tra tiêu đề màn hình Your Cart và các nhãn QTY, Description</td>
+<td></td>
+<td>0</td>
+<td>Feature.YourCartPageTest@79ca92b9</td></tr>
+<tr>
+<td title='Feature.InventoryPageTest.testOpenAndCloseMenu()'><b>testOpenAndCloseMenu</b><br>Test class: Feature.InventoryPageTest<br>Test method: Kiểm tra mở và đóng menu bằng nút X</td>
+<td></td>
+<td>1</td>
+<td>Feature.InventoryPageTest@1a0dcaa</td></tr>
+<tr>
+<td title='Feature.SauceDemoLogin.SauceLoginTest()'><b>SauceLoginTest</b><br>Test class: Feature.SauceDemoLogin<br>Parameters: {TestCaseID=TC02, ExpectedResult=fail, ExpectedMessage=Epic sadface: Username and password do not match any user in this service, Username=standard_user, Password=secret_sauce1}</td>
+<td></td>
+<td>0</td>
+<td>Feature.SauceDemoLogin@8909f18</td></tr>
+<tr>
+<td title='Feature.CheckoutCompletePageTest.verifyGeneratePdfOrderButton()'><b>verifyGeneratePdfOrderButton</b><br>Test class: Feature.CheckoutCompletePageTest<br>Test method: Kiểm tra nút Generate PDF order</td>
+<td></td>
+<td>0</td>
+<td>Feature.CheckoutCompletePageTest@8e0379d</td></tr>
+<tr>
+<td title='Feature.CheckoutInformationPageTest.verifyEmptyFirstName()'><b>verifyEmptyFirstName</b><br>Test class: Feature.CheckoutInformationPageTest<br>Test method: Failed: Bỏ trống First Name</td>
+<td></td>
+<td>0</td>
+<td>Feature.CheckoutInformationPageTest@78b1cc93</td></tr>
+<tr>
+<td title='Feature.YourCartPageTest.verifyDisplayedProductQuantityMatchesCartBadge()'><b>verifyDisplayedProductQuantityMatchesCartBadge</b><br>Test class: Feature.YourCartPageTest<br>Test method: Kiểm tra số lượng sản phẩm hiển thị trên màn hình khớp với icon giỏ hàng</td>
+<td></td>
+<td>0</td>
+<td>Feature.YourCartPageTest@79ca92b9</td></tr>
+<tr>
+<td title='Feature.InventoryPageTest.testSortNameZToA()'><b>testSortNameZToA</b><br>Test class: Feature.InventoryPageTest<br>Test method: Kiểm tra sắp xếp sản phẩm theo tên từ Z đến A</td>
+<td></td>
+<td>0</td>
+<td>Feature.InventoryPageTest@1a0dcaa</td></tr>
+<tr>
+<td title='Feature.InventoryPageTest.testDynamicCatalogMenu()'><b>testDynamicCatalogMenu</b><br>Test class: Feature.InventoryPageTest<br>Test method: Kiểm tra mở rộng mục Dynamic Catalog trên menu</td>
+<td></td>
+<td>0</td>
+<td>Feature.InventoryPageTest@1a0dcaa</td></tr>
+<tr>
+<td title='Feature.InventoryPageTest.testNavigateToCartPage()'><b>testNavigateToCartPage</b><br>Test class: Feature.InventoryPageTest<br>Test method: Kiểm tra bấm icon Cart chuyển sang màn hình Giỏ hàng</td>
+<td></td>
+<td>0</td>
+<td>Feature.InventoryPageTest@1a0dcaa</td></tr>
+<tr>
+<td title='Feature.YourCartPageTest.verifyCheckoutNavigation()'><b>verifyCheckoutNavigation</b><br>Test class: Feature.YourCartPageTest<br>Test method: Kiểm tra nút Checkout chuyển sang trang thanh toán</td>
+<td></td>
+<td>0</td>
+<td>Feature.YourCartPageTest@79ca92b9</td></tr>
+<tr>
+<td title='Feature.InventoryPageTest.testSortPriceHighToLow()'><b>testSortPriceHighToLow</b><br>Test class: Feature.InventoryPageTest<br>Test method: Kiểm tra sắp xếp sản phẩm theo giá từ cao đến thấp</td>
+<td></td>
+<td>0</td>
+<td>Feature.InventoryPageTest@1a0dcaa</td></tr>
+<tr>
+<td title='Feature.CheckoutOverviewPageTest.verifyPaymentShippingAndTotal()'><b>verifyPaymentShippingAndTotal</b><br>Test class: Feature.CheckoutOverviewPageTest<br>Test method: Kiểm tra thông tin Payment, Shipping và tính toán tổng tiền</td>
+<td></td>
+<td>0</td>
+<td>Feature.CheckoutOverviewPageTest@19d37183</td></tr>
+<tr>
+<td title='Feature.SauceDemoLogin.SauceLoginTest()'><b>SauceLoginTest</b><br>Test class: Feature.SauceDemoLogin<br>Parameters: {TestCaseID=TC04, ExpectedResult=fail, ExpectedMessage=Epic sadface: Username and password do not match any user in this service, Username=standard_user1, Password=secret_sauce1}</td>
+<td></td>
+<td>0</td>
+<td>Feature.SauceDemoLogin@8909f18</td></tr>
+<tr>
+<td title='Feature.YourCartPageTest.verifyCartItemsInformation()'><b>verifyCartItemsInformation</b><br>Test class: Feature.YourCartPageTest<br>Test method: Kiểm tra thông tin 3 sản phẩm hiển thị đúng như trong giỏ hàng</td>
+<td></td>
+<td>0</td>
+<td>Feature.YourCartPageTest@79ca92b9</td></tr>
+<tr>
+<td title='Feature.SauceDemoLogin.SauceLoginTest()'><b>SauceLoginTest</b><br>Test class: Feature.SauceDemoLogin<br>Parameters: {TestCaseID=, ExpectedResult=fail, ExpectedMessage=Epic sadface: Username is required, Username=, Password=secret_sauce}</td>
+<td></td>
+<td>0</td>
+<td>Feature.SauceDemoLogin@8909f18</td></tr>
+<tr>
+<td title='Feature.CheckoutInformationPageTest.verifyValidCheckoutInformation()'><b>verifyValidCheckoutInformation</b><br>Test class: Feature.CheckoutInformationPageTest<br>Test method: Valid: Nhập đầy đủ thông tin hợp lệ và chuyển sang bước 2</td>
+<td></td>
+<td>0</td>
+<td>Feature.CheckoutInformationPageTest@78b1cc93</td></tr>
+<tr>
+<td title='Feature.CheckoutInformationPageTest.verifyEmptyPostalCode()'><b>verifyEmptyPostalCode</b><br>Test class: Feature.CheckoutInformationPageTest<br>Test method: Failed: Bỏ trống Zip/Postal Code</td>
+<td></td>
+<td>0</td>
+<td>Feature.CheckoutInformationPageTest@78b1cc93</td></tr>
+<tr>
+<td title='Feature.InventoryPageTest.testFooterCopyrightText()'><b>testFooterCopyrightText</b><br>Test class: Feature.InventoryPageTest<br>Test method: Kiểm tra nội dung chữ bản quyền ở Footer</td>
+<td></td>
+<td>0</td>
+<td>Feature.InventoryPageTest@1a0dcaa</td></tr>
+<tr>
+<td title='Feature.SauceDemoLogin.SauceLoginTest()'><b>SauceLoginTest</b><br>Test class: Feature.SauceDemoLogin<br>Parameters: {TestCaseID=TC01, ExpectedResult=pass, ExpectedMessage=, Username=standard_user, Password=secret_sauce}</td>
+<td></td>
+<td>0</td>
+<td>Feature.SauceDemoLogin@8909f18</td></tr>
+<tr>
+<td title='Feature.YourCartPageTest.verifyRemoveProductFromCart()'><b>verifyRemoveProductFromCart</b><br>Test class: Feature.YourCartPageTest<br>Test method: Kiểm tra chức năng xóa 1 sản phẩm khỏi giỏ hàng</td>
+<td></td>
+<td>0</td>
+<td>Feature.YourCartPageTest@79ca92b9</td></tr>
+<tr>
+<td title='Feature.InventoryPageTest.testLogoutFromMenu()'><b>testLogoutFromMenu</b><br>Test class: Feature.InventoryPageTest<br>Test method: Kiểm tra chức năng Logout từ menu</td>
+<td></td>
+<td>0</td>
+<td>Feature.InventoryPageTest@1a0dcaa</td></tr>
+<tr>
+<td title='Feature.InventoryPageTest.testAddAndRemoveProduct()'><b>testAddAndRemoveProduct</b><br>Test class: Feature.InventoryPageTest<br>Test method: Kiểm tra thêm và xóa sản phẩm khỏi giỏ hàng</td>
+<td></td>
+<td>0</td>
+<td>Feature.InventoryPageTest@1a0dcaa</td></tr>
+<tr>
+<td title='Feature.CheckoutOverviewPageTest.verifyFinishButton()'><b>verifyFinishButton</b><br>Test class: Feature.CheckoutOverviewPageTest<br>Test method: Kiểm tra nút Finish hoàn tất đơn hàng</td>
+<td></td>
+<td>0</td>
+<td>Feature.CheckoutOverviewPageTest@19d37183</td></tr>
+<tr>
+<td title='Feature.SauceDemoLogin.SauceLoginTest()'><b>SauceLoginTest</b><br>Test class: Feature.SauceDemoLogin<br>Parameters: {TestCaseID=TC05, ExpectedResult=fail, ExpectedMessage=Epic sadface: Password is required, Username=standard_user, Password=}</td>
+<td></td>
+<td>0</td>
+<td>Feature.SauceDemoLogin@8909f18</td></tr>
+<tr>
+<td title='Feature.CheckoutCompletePageTest.verifyBackHomeButton()'><b>verifyBackHomeButton</b><br>Test class: Feature.CheckoutCompletePageTest<br>Test method: Kiểm tra nút Back Home quay về trang sản phẩm</td>
+<td></td>
+<td>0</td>
+<td>Feature.CheckoutCompletePageTest@8e0379d</td></tr>
+<tr>
+<td title='Feature.InventoryPageTest.testSortPriceLowToHigh()'><b>testSortPriceLowToHigh</b><br>Test class: Feature.InventoryPageTest<br>Test method: Kiểm tra chức năng sắp xếp giá từ thấp đến cao</td>
+<td></td>
+<td>0</td>
+<td>Feature.InventoryPageTest@1a0dcaa</td></tr>
+<tr>
+<td title='Feature.CheckoutInformationPageTest.verifyEmptyAllFields()'><b>verifyEmptyAllFields</b><br>Test class: Feature.CheckoutInformationPageTest<br>Test method: Failed: Bỏ trống tất cả các trường</td>
+<td></td>
+<td>0</td>
+<td>Feature.CheckoutInformationPageTest@78b1cc93</td></tr>
+<tr>
+<td title='Feature.CheckoutCompletePageTest.verifyOrderCompleteSuccess()'><b>verifyOrderCompleteSuccess</b><br>Test class: Feature.CheckoutCompletePageTest<br>Test method: Kiểm tra thông báo đặt hàng thành công</td>
+<td></td>
+<td>0</td>
+<td>Feature.CheckoutCompletePageTest@8e0379d</td></tr>
+<tr>
+<td title='Feature.InventoryPageTest.testAboutFromMenu()'><b>testAboutFromMenu</b><br>Test class: Feature.InventoryPageTest<br>Test method: Kiểm tra điều hướng sang trang About từ menu</td>
+<td></td>
+<td>17</td>
+<td>Feature.InventoryPageTest@1a0dcaa</td></tr>
+<tr>
+<td title='Feature.CheckoutOverviewPageTest.verifyOverviewItems()'><b>verifyOverviewItems</b><br>Test class: Feature.CheckoutOverviewPageTest<br>Test method: Kiểm tra Title và danh sách sản phẩm hiển thị</td>
+<td></td>
+<td>0</td>
+<td>Feature.CheckoutOverviewPageTest@19d37183</td></tr>
+<tr>
+<td title='Feature.YourCartPageTest.verifyContinueShoppingButton()'><b>verifyContinueShoppingButton</b><br>Test class: Feature.YourCartPageTest<br>Test method: Kiểm tra nút Continue Shopping điều hướng về trang danh sách sản phẩm</td>
+<td></td>
+<td>0</td>
+<td>Feature.YourCartPageTest@79ca92b9</td></tr>
+<tr>
+<td title='Feature.CheckoutInformationPageTest.verifyEmptyLastName()'><b>verifyEmptyLastName</b><br>Test class: Feature.CheckoutInformationPageTest<br>Test method: Failed: Bỏ trống Last Name</td>
+<td></td>
+<td>0</td>
+<td>Feature.CheckoutInformationPageTest@78b1cc93</td></tr>
+<tr>
+<td title='Feature.CheckoutInformationPageTest.verifyCancelButton()'><b>verifyCancelButton</b><br>Test class: Feature.CheckoutInformationPageTest<br>Test method: Kiểm tra nút Cancel quay lại trang giỏ hàng</td>
+<td></td>
+<td>0</td>
+<td>Feature.CheckoutInformationPageTest@78b1cc93</td></tr>
+<tr>
+<td title='Feature.InventoryPageTest.testResetAppState()'><b>testResetAppState</b><br>Test class: Feature.InventoryPageTest<br>Test method: Kiểm tra chức năng Reset App State trong menu</td>
+<td></td>
+<td>20</td>
+<td>Feature.InventoryPageTest@1a0dcaa</td></tr>
+<tr>
+<td title='Feature.CheckoutOverviewPageTest.verifyCancelButton()'><b>verifyCancelButton</b><br>Test class: Feature.CheckoutOverviewPageTest<br>Test method: Kiểm tra nút Cancel quay về trang Products</td>
+<td></td>
+<td>0</td>
+<td>Feature.CheckoutOverviewPageTest@19d37183</td></tr>
+</table><p>
+</body>
+</html>
